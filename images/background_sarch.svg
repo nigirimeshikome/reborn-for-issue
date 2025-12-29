@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 80">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #4d4d4d;
+        stroke-width: 3.75px;
+      }
+
+      .cls-3 {
+        fill: #f2f2f2;
+      }
+
+      .cls-2 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <rect class="cls-3" x="4.15" y="8.93" width="590.14" height="62.78" rx="31.39" ry="31.39"/>
+  <g>
+    <circle class="cls-1" cx="53.82" cy="38.62" r="11.6"/>
+    <line class="cls-2" x1="62.25" y1="47.3" x2="68.58" y2="53.62"/>
+  </g>
+</svg>
